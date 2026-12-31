@@ -1,0 +1,62 @@
+[
+  {
+    "path": "brand/logo.jpg",
+    "bytes": 142655,
+    "sha256": "bfbf89ae0b6dc1997299dbfe8356577c1f62419c59562b3687f2d73c8e68e6b5"
+  },
+  {
+    "path": "brand/logo-transparent.png",
+    "bytes": 624108,
+    "sha256": "1a94bf308f293041d61531bcf79d1087316bab739518d9f1894bdbd8dae52ab0"
+  },
+  {
+    "path": "audio/calm-music-1.m4a",
+    "bytes": 485919,
+    "sha256": "dbcb97b6d985d713cd7cc510a2c054d831d1adb2cbbd7b085563112b00eda68f"
+  },
+  {
+    "path": "audio/calm-music-2.m4a",
+    "bytes": 486191,
+    "sha256": "732c510a730031495e17e405f8c29e6707dc74dda0f951c359d2820a20677de3"
+  },
+  {
+    "path": "audio/calm-music-3.m4a",
+    "bytes": 485881,
+    "sha256": "0f55321a08e9c370c7833da2feaaca019bf57b7d4c1505851b384124575fc9f7"
+  },
+  {
+    "path": "audio/umrah-music-source.m4a",
+    "bytes": 1635072,
+    "sha256": "396a7a9af5cd398a93e7e104ae0cbab707461afa4399d759fcbe52b0cbf2fed2"
+  },
+  {
+    "path": "audio/umrah-music-24s.m4a",
+    "bytes": 483419,
+    "sha256": "56b3aa387367f663c1d639974ecdfd91dea5c6b860f414bfa9880919393fb573"
+  },
+  {
+    "path": "scripts/make-reel.py",
+    "bytes": 4292,
+    "sha256": "d294dfbc9e4e98dfef49f65fa1d3dcc2476b556cc76ed6771f1eb7a36c5f3b02"
+  },
+  {
+    "path": "scripts/make-calm-music.py",
+    "bytes": 4437,
+    "sha256": "2a53e8b110dc9fa6497ac6efc7a38e7e2cadbf66388df9961ab55641682ae875"
+  },
+  {
+    "path": "scripts/make-stick01-booking.py",
+    "bytes": 47821,
+    "sha256": "961728617687803d9ff00bb43fd79ca937c27a08660387bc7d9dda3818be001f"
+  },
+  {
+    "path": "docs/umrah-video-style.md",
+    "bytes": 4795,
+    "sha256": "b5aa990467ed4b28d7756cd6d40e489fff6ae1498083f07f3bcfa2b7082ba206"
+  },
+  {
+    "path": "videos/ALWAFA-flight-30s-voiced.mp4",
+    "bytes": 3140282,
+    "sha256": "2720a0800ec1776e4753dfeef3af3233eec87841373eb920854bfffdd0030a12"
+  }
+]
